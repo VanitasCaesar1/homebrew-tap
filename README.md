@@ -21,3 +21,13 @@ brew install --HEAD VanitasCaesar1/tap/zvault
 - [Documentation](https://docs.zvault.cloud)
 - [GitHub](https://github.com/VanitasCaesar1/zvault)
 - [crates.io](https://crates.io/crates/zvault-cli)
+
+## Cyber
+
+One brain, many agents: memory, rules and a guard for coding agents ([GitHub](https://github.com/VanitasCaesar1/cyber)).
+
+```bash
+brew install vanitascaesar1/tap/cyber
+```
+
+Before `brew uninstall cyber`, run `cyber hooks uninstall --all`.
